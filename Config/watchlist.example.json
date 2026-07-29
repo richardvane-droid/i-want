@@ -1,0 +1,450 @@
+{
+  "products" : [
+    {
+      "aliases" : [
+        {
+          "id" : "xiaomi-nas",
+          "mayBeDifferentProject" : false,
+          "value" : "小米 NAS"
+        },
+        {
+          "id" : "xiaomi-storage",
+          "mayBeDifferentProject" : false,
+          "value" : "小米智能存储"
+        }
+      ],
+      "category" : "upcoming",
+      "createdAt" : "2025-01-01T00:00:00Z",
+      "enabled" : true,
+      "firstBaselinePending" : false,
+      "id" : "xiaomi-smart-storage",
+      "marketplaceEnabled" : true,
+      "name" : "小米智能存储/小米 NAS",
+      "separationRules" : [
+        "版本、容量和硬盘组合分别统计；单独硬盘不计入整机样本"
+      ],
+      "updatedAt" : "2025-01-01T00:00:00Z",
+      "variants" : [
+        {
+          "id" : "retail",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "量产零售版",
+          "priceStatus" : "marketplace"
+        },
+        {
+          "id" : "test",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "测试版",
+          "priceStatus" : "marketplace"
+        },
+        {
+          "id" : "engineering",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "工程机",
+          "priceStatus" : "marketplace"
+        },
+        {
+          "id" : "media",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "媒体机",
+          "priceStatus" : "marketplace"
+        }
+      ]
+    },
+    {
+      "aliases" : [
+        {
+          "id" : "skynomad",
+          "mayBeDifferentProject" : false,
+          "value" : "SkyNomad"
+        },
+        {
+          "id" : "pengcheng",
+          "mayBeDifferentProject" : false,
+          "value" : "小米澎程"
+        },
+        {
+          "id" : "xuntian",
+          "mayBeDifferentProject" : true,
+          "value" : "小米寻天"
+        },
+        {
+          "id" : "kunlun",
+          "mayBeDifferentProject" : true,
+          "value" : "昆仑"
+        },
+        {
+          "id" : "n90",
+          "mayBeDifferentProject" : true,
+          "value" : "N90"
+        },
+        {
+          "id" : "n9",
+          "mayBeDifferentProject" : true,
+          "value" : "N9"
+        },
+        {
+          "id" : "yu9",
+          "mayBeDifferentProject" : true,
+          "value" : "YU9"
+        }
+      ],
+      "category" : "upcoming",
+      "createdAt" : "2025-01-01T00:00:00Z",
+      "enabled" : true,
+      "firstBaselinePending" : false,
+      "id" : "xiaomi-skynomad",
+      "marketplaceEnabled" : false,
+      "name" : "小米原厂升顶帐篷露营车型",
+      "separationRules" : [
+        "检索别名不得默认属于同一项目",
+        "车辆默认不进入闲鱼统计"
+      ],
+      "updatedAt" : "2025-01-01T00:00:00Z",
+      "variants" : [
+        {
+          "id" : "unknown",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "未定正式车型",
+          "priceStatus" : "unannounced"
+        }
+      ]
+    },
+    {
+      "aliases" : [
+        {
+          "id" : "vala-kcar-alias",
+          "mayBeDifferentProject" : false,
+          "value" : "Kcar"
+        }
+      ],
+      "category" : "upcoming",
+      "createdAt" : "2025-01-01T00:00:00Z",
+      "enabled" : true,
+      "firstBaselinePending" : false,
+      "id" : "vala-kcar",
+      "marketplaceEnabled" : false,
+      "name" : "VALA Kcar 最小露营车",
+      "separationRules" : [
+        "不得使用 VALA Home 或 VALA Pro 信息替代 Kcar"
+      ],
+      "updatedAt" : "2025-01-01T00:00:00Z",
+      "variants" : [
+        {
+          "id" : "kcar",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "Kcar",
+          "priceStatus" : "unannounced"
+        }
+      ]
+    },
+    {
+      "aliases" : [
+        {
+          "id" : "starlink-next-mini",
+          "mayBeDifferentProject" : true,
+          "value" : "下一代 Mini"
+        },
+        {
+          "id" : "mini-rugged",
+          "mayBeDifferentProject" : true,
+          "value" : "Mini Rugged"
+        },
+        {
+          "id" : "mini-battery",
+          "mayBeDifferentProject" : true,
+          "value" : "内置电池版本"
+        }
+      ],
+      "category" : "released",
+      "createdAt" : "2025-01-01T00:00:00Z",
+      "enabled" : true,
+      "firstBaselinePending" : false,
+      "id" : "starlink-mini",
+      "marketplaceEnabled" : true,
+      "name" : "Starlink Mini",
+      "separationRules" : [
+        "不得把 Starlink 卫星型号识别为用户终端"
+      ],
+      "updatedAt" : "2025-01-01T00:00:00Z",
+      "variants" : [
+        {
+          "id" : "current",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "当前 Mini 用户终端",
+          "priceStatus" : "marketplace"
+        },
+        {
+          "id" : "next",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "下一代 Mini",
+          "priceStatus" : "unannounced"
+        },
+        {
+          "id" : "rugged",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "Mini Rugged",
+          "priceStatus" : "unannounced"
+        },
+        {
+          "id" : "battery",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "内置电池版本",
+          "priceStatus" : "unannounced"
+        }
+      ]
+    },
+    {
+      "aliases" : [
+
+      ],
+      "category" : "upcoming",
+      "createdAt" : "2025-01-01T00:00:00Z",
+      "enabled" : true,
+      "firstBaselinePending" : false,
+      "id" : "apple-foldable",
+      "marketplaceEnabled" : false,
+      "name" : "苹果折叠手机",
+      "separationRules" : [
+        "未获苹果官方确认的名称、价格和规格一律标记为传闻"
+      ],
+      "updatedAt" : "2025-01-01T00:00:00Z",
+      "variants" : [
+        {
+          "id" : "unconfirmed",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "未确认正式名称",
+          "priceStatus" : "unannounced"
+        }
+      ]
+    },
+    {
+      "aliases" : [
+
+      ],
+      "category" : "released",
+      "createdAt" : "2025-01-01T00:00:00Z",
+      "enabled" : true,
+      "firstBaselinePending" : false,
+      "id" : "huawei-trifold",
+      "marketplaceEnabled" : true,
+      "name" : "华为三折叠手机产品族",
+      "separationRules" : [
+        "Mate XT、Mate XTs 与下一代三折叠分别维护，禁止混用规格和二手价格"
+      ],
+      "updatedAt" : "2025-01-01T00:00:00Z",
+      "variants" : [
+        {
+          "id" : "mate-xt",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "Mate XT",
+          "priceStatus" : "marketplace"
+        },
+        {
+          "id" : "mate-xts",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "Mate XTs",
+          "priceStatus" : "marketplace"
+        },
+        {
+          "id" : "next-generation",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "下一代三折叠",
+          "priceStatus" : "unannounced"
+        }
+      ]
+    },
+    {
+      "aliases" : [
+
+      ],
+      "category" : "discontinued",
+      "createdAt" : "2025-01-01T00:00:00Z",
+      "enabled" : true,
+      "firstBaselinePending" : false,
+      "id" : "pixel-stand-2",
+      "marketplaceEnabled" : true,
+      "name" : "Google Pixel Stand 2",
+      "separationRules" : [
+        "与第一代、仿品和兼容底座分开"
+      ],
+      "updatedAt" : "2025-01-01T00:00:00Z",
+      "variants" : [
+        {
+          "id" : "dock-only",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "仅底座",
+          "priceStatus" : "marketplace"
+        },
+        {
+          "id" : "complete-kit",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "完整电源套装",
+          "priceStatus" : "marketplace"
+        }
+      ]
+    },
+    {
+      "aliases" : [
+
+      ],
+      "category" : "released",
+      "createdAt" : "2025-01-01T00:00:00Z",
+      "enabled" : true,
+      "firstBaselinePending" : false,
+      "id" : "meta-rayban-display",
+      "marketplaceEnabled" : true,
+      "name" : "Meta Ray-Ban Display",
+      "separationRules" : [
+        "与普通无显示屏 Ray-Ban Meta、Oakley Meta 和 Orion 原型分开",
+        "完整套装包含眼镜、匹配的 Neural Band、充电盒和必要配件"
+      ],
+      "updatedAt" : "2025-01-01T00:00:00Z",
+      "variants" : [
+        {
+          "id" : "complete-set",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "完整套装",
+          "priceStatus" : "marketplace"
+        }
+      ]
+    },
+    {
+      "aliases" : [
+
+      ],
+      "category" : "released",
+      "createdAt" : "2025-01-01T00:00:00Z",
+      "enabled" : true,
+      "firstBaselinePending" : false,
+      "id" : "apple-studio-display-xdr-2026",
+      "marketplaceEnabled" : true,
+      "name" : "Apple Studio Display XDR（2026款27英寸）",
+      "separationRules" : [
+        "不同玻璃、支架和 VESA 版本分别统计",
+        "不得与普通 Studio Display 混算"
+      ],
+      "updatedAt" : "2025-01-01T00:00:00Z",
+      "variants" : [
+        {
+          "id" : "standard-adjustable",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "标准玻璃+可调支架",
+          "priceStatus" : "marketplace"
+        },
+        {
+          "id" : "nano-adjustable",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "Nano-texture+可调支架",
+          "priceStatus" : "marketplace"
+        },
+        {
+          "id" : "standard-vesa",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "标准玻璃+VESA",
+          "priceStatus" : "marketplace"
+        },
+        {
+          "id" : "nano-vesa",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "Nano-texture+VESA",
+          "priceStatus" : "marketplace"
+        }
+      ]
+    },
+    {
+      "aliases" : [
+
+      ],
+      "category" : "discontinued",
+      "createdAt" : "2025-01-01T00:00:00Z",
+      "enabled" : true,
+      "firstBaselinePending" : false,
+      "id" : "apple-pro-display-xdr",
+      "marketplaceEnabled" : true,
+      "name" : "Apple Pro Display XDR（旧款32英寸6K）",
+      "separationRules" : [
+        "玻璃类型及是否含 Pro Stand/VESA 分组统计"
+      ],
+      "updatedAt" : "2025-01-01T00:00:00Z",
+      "variants" : [
+        {
+          "id" : "standard-display",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "标准玻璃仅显示器",
+          "priceStatus" : "marketplace"
+        },
+        {
+          "id" : "standard-stand",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "标准玻璃+Pro Stand",
+          "priceStatus" : "marketplace"
+        },
+        {
+          "id" : "nano-display",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "Nano-texture仅显示器",
+          "priceStatus" : "marketplace"
+        },
+        {
+          "id" : "nano-stand",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "Nano-texture+Pro Stand",
+          "priceStatus" : "marketplace"
+        },
+        {
+          "id" : "vesa",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "VESA 版本",
+          "priceStatus" : "marketplace"
+        }
+      ]
+    },
+    {
+      "aliases" : [
+        {
+          "id" : "trashcan",
+          "mayBeDifferentProject" : false,
+          "value" : "垃圾桶 Mac Pro"
+        },
+        {
+          "id" : "cylinder",
+          "mayBeDifferentProject" : false,
+          "value" : "圆筒 Mac Pro"
+        }
+      ],
+      "category" : "discontinued",
+      "createdAt" : "2025-01-01T00:00:00Z",
+      "enabled" : true,
+      "firstBaselinePending" : false,
+      "id" : "mac-pro-2013",
+      "marketplaceEnabled" : true,
+      "name" : "Apple Mac Pro 2013 圆筒版高配",
+      "separationRules" : [
+        "原厂配置与后升级机分开",
+        "D300、D500 和低核心版本不得混入"
+      ],
+      "updatedAt" : "2025-01-01T00:00:00Z",
+      "variants" : [
+        {
+          "id" : "12c-d700",
+          "mainlandChinaOfficiallyAvailable" : true,
+          "name" : "12核/双D700高配",
+          "priceStatus" : "marketplace",
+          "primaryMarketplaceGroupKey" : "12c-e5-2697v2-64gb-1tb-dual-d700-original"
+        }
+      ]
+    }
+  ],
+  "schemaVersion" : 1,
+  "settings" : {
+    "notificationLevel" : "importantOnly",
+    "scheduleHour" : 9,
+    "scheduleMinute" : 0,
+    "scheduleTimeZoneID" : "Asia/Shanghai",
+    "suspendedSourceModules" : [
+      "xiaomi-new-product-calendar",
+      "sams-club-new-product-calendar"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+node_modules/
+
+# Runtime data can contain browsing history, marketplace messages, and local state.
+data/
+runtime/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+state.json
+inbox/
+
+# Never commit credentials or session material.
+.env
+.env.*
+*.cookie
+*.cookies
+*.session
+*.keychain
+secrets.json

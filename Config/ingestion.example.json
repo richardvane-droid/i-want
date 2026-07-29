@@ -1,0 +1,32 @@
+{
+  "communityDiscussions": [],
+  "featureSpeculations": [],
+  "listings": [],
+  "sellerConversations": [],
+  "sourceFailures": [],
+  "updates": [
+    {
+      "contentFingerprint": "replace-with-stable-content-fingerprint",
+      "evidence": [
+        {
+          "fetchedAt": "2026-07-29T01:05:00Z",
+          "grade": "A",
+          "id": "source-example-official-20260729",
+          "independentSourceKey": "brand-official",
+          "kind": "official",
+          "originalPublishedAt": "2026-07-29T01:00:00Z",
+          "publisher": "品牌官网",
+          "sourceURL": "https://example.invalid/original-announcement",
+          "title": "原始公告标题"
+        }
+      ],
+      "fact": "替换为原始来源可以直接支持的新事实",
+      "firstObservedAt": "2026-07-29T01:05:00Z",
+      "id": "update-example-stable-id",
+      "impact": "替换为对购买或等待决策的实际影响",
+      "isRumor": false,
+      "lastObservedAt": "2026-07-29T01:05:00Z",
+      "productID": "xiaomi-smart-storage"
+    }
+  ]
+}
